@@ -7,7 +7,7 @@ This toolbox includes various MATLAB functions to process flight test data from 
 
 The data flow of FMU-R and n580:
 
-<img width="1021" height="571" alt="image" src="https://github.com/user-attachments/assets/c0ad1126-974a-4920-a378-82b4a9ba5332" />
+<img width="521" height="571" alt="image" src="https://github.com/user-attachments/assets/c0ad1126-974a-4920-a378-82b4a9ba5332" />
 
 
 
