@@ -10,6 +10,7 @@ This toolbox includes various MATLAB functions to process flight test data from 
 
 The primary sections of the toolbox wiki are divided into the following pages...
 * Data processing
-* System identification
 * Data structures
-* Additional functions
+* Supporting functions
+* System identification
+
