@@ -32,7 +32,7 @@ This function estimates the true freestream pressure (p_inf) based on the INS al
 > Computes the body fixed uvw air velocities given a North-East-Down velocity solution, North-East-Down wind, and attitude solution.
 
 * `indicated_airspeed.fcn`
-> 
+> Computes indicated airspeed in US units given a differential pressure for subsonic conditions. Indicated airspeed is the airspeed based or differential pressure measurements that include sensor errors with respect to sea level conditions. See Eqn C65 in "Pitot-Statics and the Standard Atmosphere" by Erb.
 
 * `LP_15smooth.fcn`
 > Applies a 15 point digital low pass Spencer filter. See Equations 2.13 & 2.17 in Flight Vehicle System Identification by Jategaonkar.
