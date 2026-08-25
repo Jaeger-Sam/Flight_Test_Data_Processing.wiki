@@ -1,6 +1,15 @@
 Welcome to the Flight_Test_Data_Processing wiki!
 
-This wiki serves as a high level overview of the toolbox. The primary sections of the toolbox are divided into...
+This toolbox includes various MATLAB functions to process flight test data from the Bolder Flight Systems FMU-R and Honeywell n580 systems. At a high level the toolbox includes the following functionality:
+* Reading, aligning, cropping, plotting, and saving FMU-R and n580 data. 
+* Filtering and differentiation functions.
+* Airspeed and altitude conversions. 
+* Air data calibration from GPS.
+* Aircraft system identification using regression methods.
+
+
+The primary sections of the toolbox wiki are divided into the following pages...
 * Data processing
 * System identification
 * Data structures
+* Additional functions
