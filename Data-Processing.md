@@ -1,6 +1,7 @@
-The data flow for FMU-R and n580 data processing:
+The workflow for FMU-R and n580 data processing:
 
 <img width="1321" height="421" alt="image" src="https://github.com/user-attachments/assets/c0ad1126-974a-4920-a378-82b4a9ba5332" />
+<img src="https://github.com/user-attachments/assets/c0ad1126-974a-4920-a378-82b4a9ba5332" alt="Data Processing Workflow" style="width:50%; height:auto;">
 
 
 The n580 and FMU-R each generate their own binary data files (`.bin` and `.bfs` respectively) which need to be compiled via Honeywell/Bolder Flight Systems tools. In the case of the n580 data, the .bin file needs to be imported into the [Honeywell's Hguide Data reader](https://www.honeywellaerospace.com/us/en/products-and-services/products/navigation-and-sensors/navigation-systems/hguide-data-reader-software) and then can be exported as individual `.csv` files. The `.bfs` file from the FMU-R can be complied into a `.mat` file on the command line using the `mat_converter` toolbox from [Bolder Flight Systems](https://github.com/bolderflight/spaaro).
