@@ -37,15 +37,22 @@ At a high level this has the following sub structures
 ***
 **`.n580`**
 
-Raw n580 data. This 
+Raw n580 data. This is separated into two substructures: 
+* `.raw` -> attitude and IMU response. Attitude won't log until the EKF has initialized.
+* `.filt` -> outputs from the n580 EKF: position and velocity.
 
 ***
 **`.data_FMUR`**
 
+Cropped and processed data from the FMU-R associated with the outputs from `process_FMUR_data.fcn`. This data converts to US units, changes data to the standard flight dynamic body frame, converts voltages measured by the potentiometers into deflection angles, and pressures into airspeeds/altitudes. The data structure is formatted the same as the outputs of the `.RK4` flight simulation function. This data structure requires cropping indices, a calibration data structure input, and local altimeter / temperature.
 
 ***
 **`.data_n580`**
 
+Crops and converts the raw n580 data into degrees / US units and the standard flight dynamic body axes. This is the output from the `process_n580_data.fcn`. Must input cropping information (either GNSS times or indices for the raw and filtered data respectively). 
+
 
 ***
 **`.data_int`**
+
+Integrated data structure that combines the n580 data with the FMUR data and has the same data structure as `.data_FMUR`. This is the output from `combine_n580_FMUR_data.fcn`. This will replace the IMU, attitude, inertial velocity, and position variables in the `.data_FMUR` data structure with the associated n580 data.
