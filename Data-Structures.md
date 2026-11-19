@@ -2,8 +2,6 @@ The data structures used in this toolbox are split up into the following...
 
 <img src="https://github.com/user-attachments/assets/8aca7cc3-6cce-41bb-8efd-7f727ea8c221" alt="Alt Text" style="width:50%; height:auto;">
 
-<img width="1531" height="434" alt="image" src="https://github.com/user-attachments/assets/8aca7cc3-6cce-41bb-8efd-7f727ea8c221" />
-
 
 The `test_data` variable contains all of the data for a particular flight and is split up into two "raw" variables and three "processed" variables.
 
