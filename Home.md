@@ -4,6 +4,7 @@ This toolbox includes various MATLAB functions to process flight test data from 
 
 <img width="2671" height="1402" alt="IBIS_posing" src="https://github.com/user-attachments/assets/e33af8e0-0186-4aab-84fb-e5c94d65a650" />
 
+<img src="[image-url](https://github.com/user-attachments/assets/e33af8e0-0186-4aab-84fb-e5c94d65a650)" alt="Alt Text" style="width:50%; height:auto;">
 
  At a high level the toolbox includes the following functionality:
 * Reading, aligning, cropping, plotting, and saving FMU-R and n580 data. 
