@@ -1,6 +1,11 @@
 Welcome to the Flight_Test_Data_Processing wiki!
 
-This toolbox includes various MATLAB functions to process flight test data from the [Bolder Flight Systems FMU-R](https://github.com/bolderflight/spaaro) and [Honeywell n580](https://www.honeywellaerospace.com/us/en/products-and-services/products/navigation-and-sensors/navigation-systems/hguide-n580-inertial-navigation-system)  systems. At a high level the toolbox includes the following functionality:
+This toolbox includes various MATLAB functions to process flight test data from the [Bolder Flight Systems FMU-R](https://github.com/bolderflight/spaaro) and [Honeywell n580](https://www.honeywellaerospace.com/us/en/products-and-services/products/navigation-and-sensors/navigation-systems/hguide-n580-inertial-navigation-system) systems. This toolbox is built around flight testing of the Ultra Stick 120 (named IBIS) that was conducted at the University of Minnesota...
+
+<img width="2671" height="1402" alt="IBIS_posing" src="https://github.com/user-attachments/assets/e33af8e0-0186-4aab-84fb-e5c94d65a650" />
+
+
+ At a high level the toolbox includes the following functionality:
 * Reading, aligning, cropping, plotting, and saving FMU-R and n580 data. 
 * Filtering and differentiation functions.
 * Airspeed and altitude conversions. 
