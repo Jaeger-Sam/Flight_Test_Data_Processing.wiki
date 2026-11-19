@@ -5,7 +5,7 @@ This toolbox includes various MATLAB functions to process flight test data from 
 * Filtering and differentiation functions.
 * Airspeed and altitude conversions. 
 * Air data calibration from GPS.
-* Aircraft system identification using regression methods.
+* Aircraft system identification using regression (ordinary and total least-squares) and output-error methods.
 
 
 The primary sections of the toolbox wiki are divided into the following pages...
