@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Data Processing]]
 * [[Data Structures]]
-  * [[FMUR data structure]]
+  * [[FMUR Data Structure]]
 * [[Supporting Functions]]
 * [[System Identification]]
