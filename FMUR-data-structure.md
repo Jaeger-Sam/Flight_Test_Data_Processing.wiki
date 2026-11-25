@@ -2,8 +2,7 @@ The FMUR data structure contains the same data variables as in the compiled `.ma
 
 
        .FMUR - data from the FMUR
-           .adc_volt: data from the analog to digital converter which are 
-                potentiometers
+           .adc_volt: data from the analog to digital converter which are potentiometers
            .gnss - data from GNSS module
                .alt_msl_m: 
                    Altitude above Mean Sea Level (MSL), m
@@ -68,48 +67,48 @@ The FMUR data structure contains the same data variables as in the compiled `.ma
                    row at the expected rate.
                .new_data:
                    whether new data was received from the accelerometer 
-                   and gyro
+                   and gyro.
            .mag - data from the magnetometer
                .healthy:
                    whether the magnetometer is healthy. Unhealthy is 
                    defined as missing 5 frames of data in a row at the 
-                   expected rate
+                   expected rate.
                .ut:
                    the magnetometer data, with bias and scale factor 
                    corrected, and rotated into the vehicle frame, uT 
-                   [x y z]
+                   [x y z].
                .new_data:
-                   whether new data was received from the magnetometer
+                   whether new data was received from the magnetometer.
            .incept - Inceptor Data
                .ch:  
                    SBUS channel values. SBUS is 11 bits with a range of 
                    0 - 2048. Some SBUS receivers, such as FrSky, use a 
                    default range of 172 - 1811, unless an extended range 
-                   is configured
+                   is configured.
                .ch17: 
                    some SBUS transmitters and receivers support two 
                    boolean outputs, CH 17 and CH 18, which are available 
-                   here
+                   here.
                .ch18: 
                    some SBUS transmitters and receivers support two 
                    boolean outputs, CH 17 and CH 18, which are available 
-                   here
+                   here.
                .failsafe: 
                    whether the SBUS receiver has entered failsafe mode - 
                    this typically occurs if many frames of data are lost 
-                   in a row
+                   in a row.
                .lost_frame:  
-                   whether a frame of SBUS data was lost by the receiver
+                   whether a frame of SBUS data was lost by the receiver.
                .new_data: 
-                   whether new data was received by the SBUS receiver
+                   whether new data was received by the SBUS receiver.
            .nav - navigation filter data
                .accel - accelerometer data
                    .bias_mps2:
-                       gyro bias estimate from the EKF, rad/s [x y z]
+                       gyro bias estimate from the EKF, rad/s [x y z].
                    .mps2:
                        IMU acceleterometer data with the EKF estimated 
                        biases removed and digital low pass filtereing 
-                       applied, m/s/s [x y z]
+                       applied, m/s/s [x y z].
                .alt - altitude data
                    .msl_m: 
                        altitude above Mean Sea Level (MSL), m
@@ -127,11 +126,11 @@ The FMUR data structure contains the same data variables as in the compiled `.ma
                        ground track, rad
                .gyro - gyro data
                    .bias_radps: 
-                       gyro bias estimate from the EKF, rad/s [x y z]
+                       gyro bias estimate from the EKF, rad/s [x y z].
                    .radps: 
                        IMU gyro data with the EKF estimated biases removed
                        and digital low pass filtereing applied, rad/s 
-                       [x y z]
+                       [x y z].
                .home
                    .alt_wgs84_m:
                        home location (i.e. origin of the NED position) 
@@ -153,15 +152,15 @@ The FMUR data structure contains the same data variables as in the compiled `.ma
                    latitude, rad
                .mag_ut:
                    IMU magnetometer data with digital low pass filtering 
-                   applied, uT [x y z]
+                   applied, uT [x y z].
                .ned
                    .pos_m: 
                        North east down position relative to where the 
                        navigation filter was initialized, m 
-                       [north east down]
+                       [north east down].
                    .vel_mps: 
                        North east down ground velocity, m/s 
-                       [north east down]
+                       [north east down].
                .flight_path_rad:
                        flight path angle, rad
                .heading_rad:
@@ -187,7 +186,7 @@ The FMUR data structure contains the same data variables as in the compiled `.ma
                        a row at the expected rate.
                    .new_data:
                        whether new data was received from the pressure 
-                       transducer
+                       transducer.
                    .pres_pa:
                        the measured pressure, Pa
                .static
@@ -199,21 +198,21 @@ The FMUR data structure contains the same data variables as in the compiled `.ma
                        a row at the expected rate.
                    .new_data:
                        whether new data was received from the pressure 
-                       transducer
+                       transducer.
                    .pres_pa:
                        the measured pressure, Pa
            .pwr
                .mod_curr_v:
                    voltage measured on the power port current pin. 
                    Typically this is scaled by the power module mA / volt 
-                   value and is power module specific
+                   value and is power module specific.
                .mod_volt_v
                    voltage measured on the power port voltage pin. Note 
                    that this is not the battery pack voltage, typically 
                    this value needs to be scaled by the power module 
-                   volts / volt value and is power module specific
+                   volts / volt value and is power module specific.
                .rpm:
-                   revolutions per second of the motor
+                   revolutions per second of the motor.
            .sys - system data
                .telem_param:
                    n array of in-flight-tunable parameters sent from the 
@@ -244,7 +243,7 @@ The FMUR data structure contains the same data variables as in the compiled `.ma
                .batt_curr_ma:
                    battery pack current draw, mA
                .batt_remaining_prcnt: 
-                   battery pack capacity remaining, %
+                   battery pack capacity remaining, 
                .batt_remaining_time_s:
                    estimated flight time remaining, s
                .batt_volt_v: 
@@ -288,21 +287,20 @@ The FMUR data structure contains the same data variables as in the compiled `.ma
                    in the flight plan.
            .waypoint - waypoint data 
                .cmd:
-                   the command associated with the MissionItem
+                   the command associated with the MissionItem.
                .frame:
-                   the coordinate frame of the MissionItem
+                   the coordinate frame of the MissionItem.
                .param1:
-                   command dependent parameter
+                   command dependent parameter.
                .param2: 
-                   command dependent parameter
+                   command dependent parameter.
                .param3: 
-                   command dependent parameter
+                   command dependent parameter.
                .param4: 
-                   command dependent parameter
+                   command dependent parameter.
                .x: 
-                   typically latitude represented as 1e7 degrees
+                   typically latitude represented as 1e7 degrees.
                .y: 
-                   typically longitude represented as 1e7 degrees
+                   typically longitude represented as 1e7 degrees.
                .z: 
-                   typically altitude, but can be dependent on the command
-                   and frame
+                   typically altitude, but can be dependent on the command and frame.
