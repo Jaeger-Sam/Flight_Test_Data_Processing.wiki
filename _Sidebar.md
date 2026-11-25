@@ -2,5 +2,6 @@
 * [[Data Processing]]
 * [[Data Structures]]
   * [[FMUR Data Structure]]
+  * [[n580 Data Structure]]
 * [[Supporting Functions]]
 * [[System Identification]]
