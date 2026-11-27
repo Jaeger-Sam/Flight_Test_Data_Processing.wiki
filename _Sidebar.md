@@ -5,6 +5,6 @@
   * [[n580 Data Structure]]
   * [[Processed FMUR Data Structure]]
   * [[Processed n580 Data Structure]]
-  * [[Synced FMUR-n580 Data Structure]]
+  * [[Integrated FMUR-n580 Data Structure]]
 * [[Supporting Functions]]
 * [[System Identification]]
