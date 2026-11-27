@@ -1,0 +1,1 @@
+The `data_int` data structure has the same data layout as the `data_FMUR` data structure but the variables sensed by the n580 are replaced by the time-synchronized data from the n580 (IMU data, attitude, PNT solution).
