@@ -1,0 +1,1 @@
+The `data_int` data structure is the same format as the `data_FMUR` but the variables that the n580 sense/estimate are replaced. These variables are time synchronized between the two systems, and are all in US units.
