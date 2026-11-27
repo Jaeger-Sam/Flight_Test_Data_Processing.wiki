@@ -1,0 +1,1 @@
+The `data_n580` data structure crops and converts the measurement data from the `.n580` data structure into the aircraft body frame and US units.
