@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Data Processing]]
+  * [[Getting Started]]
 * [[Data Structures]]
   * [[FMUR Data Structure]]
   * [[n580 Data Structure]]
