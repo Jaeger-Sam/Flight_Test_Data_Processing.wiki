@@ -9,4 +9,7 @@ The command line will look like this:
 <img width="460" height="241" alt="image" src="https://github.com/user-attachments/assets/42c21108-5ff1-4cc6-983e-77fcd24b797f" />
 
 
-To crop and process the `test_data` data structure, call the `crop_flight_test_data(test_data).fcn`. This function will return the cropping start/end GNSS timestamps, FMU-R indices, n580 indices, and maneuver_labels. This function can automatically crop the data based on when a GNSS signal is obtained or a plot will pop up and the user can manually crop the data. 
+To crop and process the `test_data` data structure, call the `crop_flight_test_data(test_data).fcn`. This function will return the cropping start/end GNSS timestamps, FMU-R indices, n580 indices, and maneuver_labels. This function can automatically crop the data based on when a GNSS signal is obtained or a plot will pop up and the user can manually crop the data. The command line cropping routine will look like the following:
+
+<img width="445" height="580" alt="image" src="https://github.com/user-attachments/assets/78e4a3ce-f2b6-4452-ac97-94d9258d81c3" />
+
