@@ -7,3 +7,6 @@ To read in data, call the `read_flight_test_data.fcn`. This function will ask fo
 The command line will look like this:
 
 <img width="460" height="241" alt="image" src="https://github.com/user-attachments/assets/42c21108-5ff1-4cc6-983e-77fcd24b797f" />
+
+
+To crop and process the `test_data` data structure, call the `crop_flight_test_data(test_data).fcn`. This function will return the cropping start/end GNSS timestamps, FMU-R indices, n580 indices, and maneuver_labels. This function can automatically crop the data based on when a GNSS signal is obtained or a plot will pop up and the user can manually crop the data. 
