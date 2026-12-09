@@ -62,6 +62,8 @@ This function estimates the true freestream pressure (p_inf) based on the INS al
 * `press_alt.fcn`
 > Computes the pressure altitude based on static pressure. This model is based on the standard atmosphere (troposphere below 36089.24' and stratosphere above 36089.24'). See Pitot Statics and the Standard Atmosphere by Erb Pg.20.
 
+* `sutherland.fcn`
+> computes the dynamic viscosity (mu) for air given a temperature and using sutherlands law. If the input tmperature is above 1000K then will use a modified law to compute viscosity.
 
 * `theils_inequality.fcn`
 > computes Theil's inequality coefficient for two signals of the same length. A value close to zero means the two signals are correlated. A value less than .3 is a good indication that the system values are correlated.
