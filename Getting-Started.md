@@ -16,6 +16,14 @@ To crop and process the `test_data` data structure, call the `crop_flight_test_d
 A warning will be displayed if the number of measurements are not the same between the different data structures. The data can be further aligned using the `algin_gyro_thist.fcn`.
 
 
-Using the `i_FMUR_se` indices outputted from the `crop_flight_test_data.fcn`, the FMUR data can be processed using the `process_FMUR_data.fcn`. This function requires a calibration data structure to map voltages from the potentiometer to angles of the control surfaces and AoA/AoS probes as well as removing bias/scale factor errors that the air data pressure sensors have. Finally altimeter and temperature information are needed for density/altitude/airspeed calculations.
+Using the `i_FMUR_se` indices outputted from the `crop_flight_test_data.fcn`, the FMUR data can be processed using the `process_FMUR_data.fcn`. The processed data structure will convert the cropped FMUR data into US units, the aircraft body frame, airspeeds, altitues, and angles. This function requires a calibration data structure to map voltages from the potentiometer to angles of the control surfaces and AoA/AoS probes as well as removing bias/scale factor errors that the air data pressure sensors have. Finally altimeter and temperature information are needed for density/altitude/airspeed calculations.
 
 `>>data_FMUR = process_FMUR_data(test_data, i_FMUR_se, cal, altimeter, temperature);`
+
+Likewise, the cropped n580 data can be processed using the `process_n580_data.fcn`. Like the `process_FMUR_data.fcn`, the n580 processing function converts the n580 data into US units, the aircraft body frame. Either GNSS timestamps or n580 indices can be inputted.
+
+`>> data_n580 = process_n580_data(test_data, t_GNSS_start,t_GNSS_end,i_n580_raw_se,i_n580_filt_se);`
+
+
+
+
