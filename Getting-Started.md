@@ -13,3 +13,4 @@ To crop and process the `test_data` data structure, call the `crop_flight_test_d
 
 <img width="445" height="580" alt="image" src="https://github.com/user-attachments/assets/78e4a3ce-f2b6-4452-ac97-94d9258d81c3" />
 
+A warning will be displayed if the number of measurements are not the same between the different data structures. The data can be further aligned using the `algin_gyro_thist.fcn`.
