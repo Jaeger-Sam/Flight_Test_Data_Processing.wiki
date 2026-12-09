@@ -14,3 +14,8 @@ To crop and process the `test_data` data structure, call the `crop_flight_test_d
 <img width="445" height="580" alt="image" src="https://github.com/user-attachments/assets/78e4a3ce-f2b6-4452-ac97-94d9258d81c3" />
 
 A warning will be displayed if the number of measurements are not the same between the different data structures. The data can be further aligned using the `algin_gyro_thist.fcn`.
+
+
+Using the `i_FMUR_se` indices outputted from the `crop_flight_test_data.fcn`, the FMUR data can be processed using the `process_FMUR_data.fcn`. This function requires a calibration data structure to map voltages from the potentiometer to angles of the control surfaces and AoA/AoS probes as well as removing bias/scale factor errors that the air data pressure sensors have. Finally altimeter and temperature information are needed for density/altitude/airspeed calculations.
+
+`>>data_FMUR = process_FMUR_data(test_data, i_FMUR_se, cal, altimeter, temperature);`
