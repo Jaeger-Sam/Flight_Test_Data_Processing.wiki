@@ -1,7 +1,14 @@
 The following functions are included in the toolbox...
 
+* `Air_Data_KF.fcn`
+> Runs a model free Kalman filter on air data, IMU, and attitude measurements.
+
 * `air_data_tip_to_CG.fcn`
 > Translates the air data velocities measured by the probe to the center of gravity of the aircraft.
+
+* `align_gyro_thist.fcn`
+> attempts to time sync the n580 to the FMU-R data based on gyro responses. This is done to avoid using GPS time tagging. This function relies on the built in "alignsignals.fcn" in MATLAB. This function will attempt to align "filtered" and "raw" n580 data by syncing to the ending timestep of the raw GPS time tag from the n580.
+
 
 * `animate_flight_test.m`
 > This script formats the FMUR and n580 data into the appropriate form for the `aircraft_3d_animation.fcn`. This will uses the IBIS 3d model for the
@@ -9,6 +16,9 @@ animation. For more information on the animation code refer to: https://github.c
 
 * `calc_thrust.fcn`
 > Calculates thrust of a fixed-pitch propeller driven aircraft given rpm, air data, and propeller information.
+
+* `calc_prop_torque.fcn`
+> Calculates torque of a fixed-pitch propeller driven aircraft given rpm, air data, and propeller information.
 
 * calibrate_diff_press.fcn
 > Finds the differential pressure scale factor and bias errors via ordinary least squares using GPS velocity and pitch/yaw attitude measurements. Additionally a constant wind vector in the NED frame is needed. The measurement model assumes that:
@@ -21,6 +31,9 @@ This function estimates the true freestream pressure (p_inf) based on the INS al
 
 * `calibrated_airspeed.fcn`
 > computes calibrated airspeed in US units given a differential pressure for subsonic conditions. Calibrated airspeed is the airspeed based on true differential pressure measurements with respect to sea level conditions. See Eqn C65 in "Pitot-Statics and the Standard Atmosphere" by Erb.
+
+* `crop_IMU_data.fcn`
+> crops and computes accel and gyro biases and estimated noise statistics. The function will ask the user crop appropriate time histories of the n580 and FMUR when the aircraft is motionless.
 
 * `dense_alt.fcn`
 > computes the density altitude based on static pressure and temperature. This model is based on the standard atmosphere (troposphere below 36089.24' and stratosphere above 36089.24'). See Pitot Statics and the Standard Atmosphere by Erb Pg.21.
@@ -48,6 +61,10 @@ This function estimates the true freestream pressure (p_inf) based on the INS al
 
 * `press_alt.fcn`
 > Computes the pressure altitude based on static pressure. This model is based on the standard atmosphere (troposphere below 36089.24' and stratosphere above 36089.24'). See Pitot Statics and the Standard Atmosphere by Erb Pg.20.
+
+
+* `theils_inequality.fcn`
+> computes Theil's inequality coefficient for two signals of the same length. A value close to zero means the two signals are correlated. A value less than .3 is a good indication that the system values are correlated.
 
 * `true_airspeed.fcn`
 > Computes true airspeed in US units given a differential ambient pressure and density for subsonic conditions. See Eqn C48 in "Pitot-Statics and the Standard Atmosphere" by Erb.
