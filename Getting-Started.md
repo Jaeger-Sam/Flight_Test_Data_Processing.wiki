@@ -9,6 +9,13 @@ The command line will look like this:
 <img width="460" height="241" alt="image" src="https://github.com/user-attachments/assets/42c21108-5ff1-4cc6-983e-77fcd24b797f" />
 
 
+The FMUR and n580 data can be plotted with the `flight_test_plots_FMUR.fcn` and `flight_test_plots_n580.fcn` respectively,
+
+`>>flight_test_plots_FMUR(test_data.FMUR,cal,tf_save_fig,i_FMUR_s,i_FMUR_e);`
+
+`>>flight_test_plots_n580(n580,tf_save_fig,i_n580_raw_se,i_n580_filt_se)`
+
+
 To crop and process the `test_data` data structure, call the `crop_flight_test_data(test_data).fcn`. This function will return the cropping start/end GNSS timestamps, FMU-R indices, n580 indices, and maneuver_labels. This function can automatically crop the data based on when a GNSS signal is obtained or a plot will pop up and the user can manually crop the data. The command line cropping routine will look like the following:
 
 <img width="445" height="580" alt="image" src="https://github.com/user-attachments/assets/78e4a3ce-f2b6-4452-ac97-94d9258d81c3" />
@@ -24,6 +31,9 @@ Likewise, the cropped n580 data can be processed using the `process_n580_data.fc
 
 `>> data_n580 = process_n580_data(test_data, t_GNSS_start,t_GNSS_end,i_n580_raw_se,i_n580_filt_se);`
 
+Finally, the FMUR and n580 data processed structures can be combined if their cropped lengths are the same (the number of data points are the same). This new data structure is the same as the `data_FMUR` data structure but replaces all of the variables that the n580 senses/estimates with the n580 values.
+
+`>>data_int = combine_n580_FMUR_data(data_FMUR,data_n580);` 
 
 
 
