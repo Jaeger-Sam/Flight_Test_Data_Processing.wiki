@@ -44,7 +44,7 @@ Raw n580 data. This is separated into two substructures:
 ***
 **`.data_FMUR`**
 
-Cropped and processed data from the FMU-R associated with the outputs from `process_FMUR_data.fcn`. This data converts to US units, changes data to the standard flight dynamic body frame, converts voltages measured by the potentiometers into deflection angles, and pressures into airspeeds/altitudes. The data structure is formatted the same as the outputs of the `.RK4` flight simulation function. This data structure requires cropping indices, a calibration data structure input, and local altimeter / temperature.
+Cropped and processed data from the FMU-R associated with the outputs from `process_FMUR_data.fcn`. This data converts to US units, changes data to the standard flight dynamic body frame, converts voltages measured by the potentiometers into deflection angles, and pressures into airspeeds/altitudes. The data structure is formatted the same as the outputs of the `RK4.fcn` in the [FligtSim](https://github.com/Jaeger-Sam/FlightSim) toolbox. Generating this data structure requires cropping indices, a calibration data structure input, and local altimeter / temperature.
 
 ***
 **`.data_n580`**
