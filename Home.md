@@ -15,8 +15,10 @@ This toolbox includes various MATLAB functions to process flight test data from 
 The primary sections of the toolbox wiki are divided into the following pages...
 * Data processing
 * Data structures
-* Supporting functions
 * System identification
+* Supporting functions
+
+This toolbox complements the [flight simulator](https://github.com/Jaeger-Sam/FlightSim) implemented in MATLAB. A few of the data processing functions as well as system identification functions rely functions in the simulator toolbox. Additionally the some of processed data structures have the same format as the output data structure from the simulator. 
 
 Coming soon!
 Flight test data can be found here.
